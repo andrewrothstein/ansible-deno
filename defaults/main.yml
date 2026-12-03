@@ -1,6 +1,6 @@
 ---
 # defaults file for deno
-deno_ver: 2.2.11
+deno_ver: 2.9.8
 deno_os_map:
   Linux: unknown-linux-gnu
   Windows: pc-windows-msvc
@@ -611,3 +611,718 @@ deno_checksums:
     apple-darwin-x86_64: sha256:22d050fd9ae1e4c7e9822b637bd5c55d1405790665e42d883b5a1ed4554919b0
     # https://github.com/denoland/deno/releases/download/v2.2.11/deno-aarch64-apple-darwin.zip
     apple-darwin-aarch64: sha256:2e5a4ddafe53fd0fefb5249fcafe97ae513035e5a589a0a4d42450b032559e33
+  '2.2.12':
+    # https://github.com/denoland/deno/releases/download/v2.2.12/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:bb7ef8ba33d0e02f9f3507e79c3559cfcd31c8a5c64f4f1bb914f3ac83dd66d5
+    # https://github.com/denoland/deno/releases/download/v2.2.12/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:1755f366947236c15e8f469ffdee5dce845fe78af77d404149af970ab2302074
+    # https://github.com/denoland/deno/releases/download/v2.2.12/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:74dfa60a258f5a06ab339c6b4a33446c98d48f551201657fa5c8f28bb48b86b3
+    # https://github.com/denoland/deno/releases/download/v2.2.12/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:f0b94923f23968ed0882a21c5f54a1eaee02ab52c818a522b89e084c816398bc
+    # https://github.com/denoland/deno/releases/download/v2.2.12/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:0dcab0cfe848cd37aba624bfa1a975ff8f7ed5ab83e61d7d32c6a3f47754ef69
+  '2.2.13':
+    # https://github.com/denoland/deno/releases/download/v2.2.13/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:01dd4172a9a814516088bdea5988831646b50f2301a4b2783b9612161559397e
+    # https://github.com/denoland/deno/releases/download/v2.2.13/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:747171a36163cd03f77979ee6feaf2a824d48f3d6bae4ead6a08b15a08c8819a
+    # https://github.com/denoland/deno/releases/download/v2.2.13/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:4bc0c548d617051f2f2fa8d857297bc1bb2f1e37f30cea00c03a626650decd6a
+    # https://github.com/denoland/deno/releases/download/v2.2.13/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:d10832693f4f9913bdd7e973d6aa914c9b55aa2921b929035d127efa76c26d19
+    # https://github.com/denoland/deno/releases/download/v2.2.13/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:ffdc93d8e565b81d12f31a6b55c3bbaba9a1ef6434e2e5a2c3556433939d2f90
+  '2.2.14':
+    # https://github.com/denoland/deno/releases/download/v2.2.14/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:c581d0afaba895d46bdd5ad1e4533fa70131937749860adc47a8191735ca0e57
+    # https://github.com/denoland/deno/releases/download/v2.2.14/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:85ceed44d4dbb3eef4cec74010d6723a16af31a37d3a33ed273246e21c2dc81c
+    # https://github.com/denoland/deno/releases/download/v2.2.14/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:f7ab2e19f5b4fb4c47f5f889692590a49e85fd63a6d2ae7c27eff3f5ab8e49e1
+    # https://github.com/denoland/deno/releases/download/v2.2.14/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:a878c9bc764bca4b8745a38080e69d9629ab533fe651474bbcb8722809b0a66f
+    # https://github.com/denoland/deno/releases/download/v2.2.14/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:0bc5682b686437f02d9a87948c65506d9c5e50af5fd308567727f91e844c3e63
+  '2.2.15':
+    # https://github.com/denoland/deno/releases/download/v2.2.15/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:70bad6284689e7d20e9dc8fa4feab92b895396ba2bb3faf848e9078b2d75db14
+    # https://github.com/denoland/deno/releases/download/v2.2.15/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:f6f917f63a7e5be476c4221b224ea9094ee5eed30f3b2949fda24dfb15d9dc7f
+    # https://github.com/denoland/deno/releases/download/v2.2.15/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:89ed9af2b1e2a6523cdaf3670f273c11348784cba0d4eddc03a1a9a135b12cf7
+    # https://github.com/denoland/deno/releases/download/v2.2.15/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:9f0d80f96a15739d812b937f48e35b1f296117bb0f55b192d334159c0d64431f
+    # https://github.com/denoland/deno/releases/download/v2.2.15/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:b1616f8750fe5b92a861d10d0345a35bdcf03b24f2bf9cb0a3ab84f3336b9120
+  '2.3.0':
+    # https://github.com/denoland/deno/releases/download/v2.3.0/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:5d84e2d2cda27b4b65e6eb3f5a88085c4efbcb28c4a06f17f210d5db86f0a736
+    # https://github.com/denoland/deno/releases/download/v2.3.0/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:d8a5f61504d8071bb0f2ad87abd722b1b9f5b42789f92c51352df6db8b3821dc
+    # https://github.com/denoland/deno/releases/download/v2.3.0/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:eaefb8eadd55721a0013c1d7c64f533932a19290710f9ac877e0fc3b5af37273
+    # https://github.com/denoland/deno/releases/download/v2.3.0/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:3e943b23fbe287b2c67dbec803278ecd5cdc690fea9a2902d99494a6ac3931f0
+    # https://github.com/denoland/deno/releases/download/v2.3.0/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:7e20764f7b15a8af24148d5547de2e20302df224f72d672b064adde1c51baa81
+  '2.3.1':
+    # https://github.com/denoland/deno/releases/download/v2.3.1/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:b2920265e633215959b09a32b67f46c93362842bbfd27c96e8acc2d24b66f563
+    # https://github.com/denoland/deno/releases/download/v2.3.1/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:3771ede34037694591846166f6211e7a8ab5cd77a1e7143e637d4457e8708dc7
+    # https://github.com/denoland/deno/releases/download/v2.3.1/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:1b968541d115420ba04f7a5fbb5d0f8d620d9d87d492b66da5c97ca07e269b9b
+    # https://github.com/denoland/deno/releases/download/v2.3.1/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:ba34eb6ec164a0f89f5431fc1989a31f7896f76d074415f64ea70509de39fc56
+    # https://github.com/denoland/deno/releases/download/v2.3.1/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:e3d3d7b21ce89105d96c316e9370b1f05aa6e87687f40faf37a39a613a477014
+  '2.3.2':
+    # https://github.com/denoland/deno/releases/download/v2.3.2/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:fc6311f01566489ac70ab76ba939a24bde0a5c7735a9ca5dcb84d6210e5715c7
+    # https://github.com/denoland/deno/releases/download/v2.3.2/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:84a3ae2b6f00ad06bdc03337208d88101dbd2897f0fa2295f101bda435a9514b
+    # https://github.com/denoland/deno/releases/download/v2.3.2/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:3f0c6937495695415be22e72242cfc48235c026837912714a0920cb6a6bcb485
+    # https://github.com/denoland/deno/releases/download/v2.3.2/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:f3cc0dfbffed9662ec0977cb015efe8fdf7ef7934fdf2336f4b06c3099314c65
+    # https://github.com/denoland/deno/releases/download/v2.3.2/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:401057ed74ecd1e663e4bd608cb350aae1857d64055d8d83a814bb5ec998b587
+  '2.3.3':
+    # https://github.com/denoland/deno/releases/download/v2.3.3/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:cb573ef18e06b6f17db31b7a410143abfebe0c8d1faa99cb934a7c1351c75701
+    # https://github.com/denoland/deno/releases/download/v2.3.3/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:5d9dc69fbf324afe62f2c03c1241ae4629fecdb6032a1ded8a907ce480077f61
+    # https://github.com/denoland/deno/releases/download/v2.3.3/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:a40f0e4c6535834b83faaf8b09e47867ff4cbb7b12d0554bbc58e7355e9cf460
+    # https://github.com/denoland/deno/releases/download/v2.3.3/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:c39d0c5e3c3972345b29892e103449ad388328d56185075480157b47da7264f4
+    # https://github.com/denoland/deno/releases/download/v2.3.3/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:a19aa07c960e0329fe32858d1d227f996f56c9ae89d123ac6eaa63adc52541d8
+  '2.3.4':
+    # https://github.com/denoland/deno/releases/download/v2.3.4/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:501ad8ae9309093a836d446b5084fd9dc915fcd7f06a170320bf3e22a0ea4929
+    # https://github.com/denoland/deno/releases/download/v2.3.4/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:3c8f0d776c967c9173d8a0fcce78adac627dafde47fcf8f6907856f38d386273
+    # https://github.com/denoland/deno/releases/download/v2.3.4/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:c78fe54f5f12c24033d1887914d50b2d1e6cbb1f1d451ce141af2ff5ea272151
+    # https://github.com/denoland/deno/releases/download/v2.3.4/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:4a4af49ea8e4cded2fd66b925cba7401b6931f6d134c81a5e8bbd06b2fb4f9df
+    # https://github.com/denoland/deno/releases/download/v2.3.4/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:912f13ba486a55ba3e235bc91fddfd51e95a45598972ce026d34f206117cb14c
+  '2.3.5':
+    # https://github.com/denoland/deno/releases/download/v2.3.5/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:096ddb8b151adb26f34ac6a8f2beb774776e4b80173824181eb2d2f81e00d111
+    # https://github.com/denoland/deno/releases/download/v2.3.5/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:8b5c2495aa2e8763acb6fe6f5b03feda4af31a1f2628dede1e41f82a8b950366
+    # https://github.com/denoland/deno/releases/download/v2.3.5/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:aeebfb104074b94b0fc35a52b306be3ad4275d0f871263b74d0740e9e27e56d2
+    # https://github.com/denoland/deno/releases/download/v2.3.5/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:f071932798da027bb2c8da28d89e31a48ca6357ad376798628dd4766f206dca8
+    # https://github.com/denoland/deno/releases/download/v2.3.5/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:c4b97b260d534b27bd31d0dac1e7d8dd83375b08510d7889b38b734ee932bb75
+  '2.3.6':
+    # https://github.com/denoland/deno/releases/download/v2.3.6/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:b263e0989e5ceb169f5b91b96de6b1cf6ce4951d54b58b7ea29c6248bf075342
+    # https://github.com/denoland/deno/releases/download/v2.3.6/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:2f3d086d42e1be40457dd738c660f68cabe26a2a7005d3c8d53a3cb221118f61
+    # https://github.com/denoland/deno/releases/download/v2.3.6/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:e52678586efef33bf0520b617a42d21946f7e9d2464c97ecc56c8f8316df7479
+    # https://github.com/denoland/deno/releases/download/v2.3.6/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:1f34d8fd4b4faa1646f13aaf02054564002774b03aa3d61c78b4a3fce9c9a1a7
+    # https://github.com/denoland/deno/releases/download/v2.3.6/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:2d539dd5df70f0195bd51b746fd7696f74fdd401e32a4b2f51c0901ed295015e
+  '2.3.7':
+    # https://github.com/denoland/deno/releases/download/v2.3.7/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:63f55a621441fbbc8830324baf3d9c7a94928c7fb6b8ad54265dc9442dcd1dd2
+    # https://github.com/denoland/deno/releases/download/v2.3.7/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:fbf420aee4469094bd91e595dd78814c94737dfb1d26e640b13aa938a9663cf8
+    # https://github.com/denoland/deno/releases/download/v2.3.7/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:5c3b396d190efa2c348a1935cbfec8e7eac2d428efef3b413174ebebbb6817d4
+    # https://github.com/denoland/deno/releases/download/v2.3.7/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:49655e8059ffd59976bf23f9ed0d843c9c6e33ceb3d0e780bd3d87ee5e051734
+    # https://github.com/denoland/deno/releases/download/v2.3.7/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:764389a4d499c56e7b950d4d7d9bb52a9a55b87717d25f6ce65faee895dfa2f0
+  '2.4.0':
+    # https://github.com/denoland/deno/releases/download/v2.4.0/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:87666ac59907bcfd63948c61169fcaf3a853962ddf575de2b564541f78dace69
+    # https://github.com/denoland/deno/releases/download/v2.4.0/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:2fcf74fe70418ffe28193a67bd3ca36b87ca775b9c17219fbd4419e374878da1
+    # https://github.com/denoland/deno/releases/download/v2.4.0/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:25cbb76b4a1ce404a4ebfe1995edb475d206d5fdaa92b1632838256d552cd026
+    # https://github.com/denoland/deno/releases/download/v2.4.0/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:a96844c60e295c9852964ac5412ee27316f2318593d5a75700daa5f34c6b1a88
+    # https://github.com/denoland/deno/releases/download/v2.4.0/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:c913d018d64c48dcc5b7b90d844efb6d017595a7c1e237f89141df1b3ef8b962
+  '2.4.1':
+    # https://github.com/denoland/deno/releases/download/v2.4.1/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:9cd61b07ddd4956aa1ca5b4a0d7f3a404da8e5fd6228d22e1a6486aafcc081a9
+    # https://github.com/denoland/deno/releases/download/v2.4.1/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:238d963c41db789b0c871d58ebb4b4f84c042300e162392477071bca1355e5ac
+    # https://github.com/denoland/deno/releases/download/v2.4.1/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:34b67ef8dfd0e9a0ad06c73b2e22647d5164543e68a2f5fd0673376d8295421b
+    # https://github.com/denoland/deno/releases/download/v2.4.1/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:5d019de797555e716ac10ac2b6a9da22eb80962b90f9c5ac6fb5b9dcaf12427f
+    # https://github.com/denoland/deno/releases/download/v2.4.1/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:8324369bd7d246989a83f62ce197678fdd70f7560bc5df0d9b13362416dd3cd8
+  '2.4.2':
+    # https://github.com/denoland/deno/releases/download/v2.4.2/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:d84778633215b7cb93cf7690860d6241f632b087bd2a19de12cd410e6b2e157a
+    # https://github.com/denoland/deno/releases/download/v2.4.2/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:4a3218e3ca99f2abbc41d20691bca7942d18ebcb01db6b4389cbb91eabf1055f
+    # https://github.com/denoland/deno/releases/download/v2.4.2/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:5a8c816f6e720378a74c2567679ba2a799c815b8c2ffc06b0e71da6c2a9bf189
+    # https://github.com/denoland/deno/releases/download/v2.4.2/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:fa47eb72b8d1f3499a7fb3e6c7bbcd3b1e6407112bb03fafd40aa8038a54b93e
+    # https://github.com/denoland/deno/releases/download/v2.4.2/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:732f3ce50dc64a63972ca4efb48679299c01663ce918f710d695a68ce5f4c936
+  '2.4.3':
+    # https://github.com/denoland/deno/releases/download/v2.4.3/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:6ac18c7d95bedce23477adaccc2beeccdab05123fd1d7488bd62dff805d42f74
+    # https://github.com/denoland/deno/releases/download/v2.4.3/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:93eae794e4122edd88ae5602fa3d4919d23c9ba1af0fbb3aa78fb1d6c0423116
+    # https://github.com/denoland/deno/releases/download/v2.4.3/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:c58e3545e59d3fa9fd608a8f8e4a162eaa9fa137de3f0d4740321abec40357c9
+    # https://github.com/denoland/deno/releases/download/v2.4.3/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:cf1d57045230377b8dd764a6b3f33325c82293f9003cfe60dd9cd7a655e186f5
+    # https://github.com/denoland/deno/releases/download/v2.4.3/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:fb5cc12a2001ab11cfc2240ba705c7fdda9cb58154c59d6c0ee3330e569ed328
+  '2.4.4':
+    # https://github.com/denoland/deno/releases/download/v2.4.4/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:e52b05627ee9c99a166624e491fbaa6edf2a4472601d736df113b6ac977fce19
+    # https://github.com/denoland/deno/releases/download/v2.4.4/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:f8ed0f4cc09c7b84b7453f53b365b5ef9f06a72dcf6ff1311ee82b48979f1548
+    # https://github.com/denoland/deno/releases/download/v2.4.4/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:55cf2a21a7c1e80afd8cfb5866655f17cf4650552596f4730117b96101c2b331
+    # https://github.com/denoland/deno/releases/download/v2.4.4/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:c986a55b9ad9bf5f62a98239dc31d03bd83e93bdbc9052fb9ebe360553bf88ef
+    # https://github.com/denoland/deno/releases/download/v2.4.4/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:aa6d97661f1edd5f74b70164be893171f57c213ad06a2e9e663fb803707645c0
+  '2.4.5':
+    # https://github.com/denoland/deno/releases/download/v2.4.5/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:6f9d8115bb3df582c0c5674507e906323b680be0f0b15e735d0cd5ec6be44444
+    # https://github.com/denoland/deno/releases/download/v2.4.5/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:4e3e86739fe527c6891dbfa73799a5ec1b11f45898aaebf73bf3247c2e6a53dd
+    # https://github.com/denoland/deno/releases/download/v2.4.5/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:9d89dd28951e4176a8c7643dc98401757e1ff0f83585f25921496195b3669c08
+    # https://github.com/denoland/deno/releases/download/v2.4.5/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:cd46e3d5c06fbd21ef12742def67cc12ef83a2f99d44e00419615f99de056574
+    # https://github.com/denoland/deno/releases/download/v2.4.5/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:d21374dc6aa02b493467ec2f6d865cab95cffebb89aab242dc1acf95274681ee
+  '2.5.0':
+    # https://github.com/denoland/deno/releases/download/v2.5.0/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:4561adb06b13f287a3785276cb29f377b7ffb49d54290178223b037e161446d3
+    # https://github.com/denoland/deno/releases/download/v2.5.0/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:81d2ef446954429f0dcbcb24cdce115e5bb2c3a3548b79c01b49ec959682ac9b
+    # https://github.com/denoland/deno/releases/download/v2.5.0/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:efbbdcdf4b97e89c13bfab1b52e259fbaf73a38ccdca4f132ecb6a500de06f6d
+    # https://github.com/denoland/deno/releases/download/v2.5.0/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:7b81603c8219a7ff034def4c1b1d04a25b27f5bf2388265f0d32a8c137d5ab95
+    # https://github.com/denoland/deno/releases/download/v2.5.0/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:dcc5f190ed80f021a9766ffd3ec9379d3b877752e18606cc30f7d2a07066798b
+  '2.5.1':
+    # https://github.com/denoland/deno/releases/download/v2.5.1/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:bceddde4ff520f21c3767d893fe3d2d83df788346d3ad6f03d8abcd0392eb3ab
+    # https://github.com/denoland/deno/releases/download/v2.5.1/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:fa9822bf4fae820126b4fe3f1925010c14ca5f626f5ad743b3d6c3c20e33ad1a
+    # https://github.com/denoland/deno/releases/download/v2.5.1/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:2a0e361bc58ffc486ba8202a4d65f275a0f6b6c9e30896e4ebecfebe3d21b561
+    # https://github.com/denoland/deno/releases/download/v2.5.1/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:4d15276fa2d5e3d4ad13569fb95acb40ee2f03ba1f662a4215fcc2c60ff46216
+    # https://github.com/denoland/deno/releases/download/v2.5.1/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:f742a8eb400a370557fc988418dcfc95ac59c3f5bf996b47db92d868b158eb0a
+  '2.5.2':
+    # https://github.com/denoland/deno/releases/download/v2.5.2/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:520fd4bc2d18b50b6ac2ea8b7d0f7f6a35588e412754a081e8c6afd4b15264c4
+    # https://github.com/denoland/deno/releases/download/v2.5.2/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:e7dca4989847db4237589153ff6cc572b212c8dd1640219b6788badfc8f9a3ef
+    # https://github.com/denoland/deno/releases/download/v2.5.2/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:5201c10f36bd9cfc090847bb7174296a1f3c154a539cee99ba092c358d07fdc7
+    # https://github.com/denoland/deno/releases/download/v2.5.2/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:d7e93d8eb0acfea43e989f0599c95a8845ba3d35f0e43de8fa6263be749a810e
+    # https://github.com/denoland/deno/releases/download/v2.5.2/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:1f6ee24f8273acacde8313e3f1ef615914db7c9bb9427314e7c0b445b402ab98
+  '2.5.3':
+    # https://github.com/denoland/deno/releases/download/v2.5.3/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:421add1fbc9616bf0a6dee0e330804122043ab2bf8cd884fa9ab9afddf2aea67
+    # https://github.com/denoland/deno/releases/download/v2.5.3/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:78ad2cba6baef94af3e9140e952377bbe286f191b071a0f634bf53c2f618b6f1
+    # https://github.com/denoland/deno/releases/download/v2.5.3/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:c7cb8340165c75708cd6311ba93fa3eb88cd9a8f6525af74772ffea01c719b24
+    # https://github.com/denoland/deno/releases/download/v2.5.3/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:ab0f74494b50daa0f2fc6721de0f8944ec623edd679ebfda163fce7dadef3957
+    # https://github.com/denoland/deno/releases/download/v2.5.3/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:23204f978f64ccd258c9c6dbfd77960e07fbf86077b2999861583ef22eb9140a
+  '2.5.4':
+    # https://github.com/denoland/deno/releases/download/v2.5.4/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:8a04bb02a1dcd56ed060e55281df4b306ca4553a0d02b53b666063f465f2193a
+    # https://github.com/denoland/deno/releases/download/v2.5.4/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:32a9f397221efd12e9c07534ecbf22af17d610294b9636d4151793d6b7412b29
+    # https://github.com/denoland/deno/releases/download/v2.5.4/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:1c40c73193960fcbed9341764d43bbd35e381eddbcf7d6cba7c2f3c0cabe96fb
+    # https://github.com/denoland/deno/releases/download/v2.5.4/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:bda20c2edb39d614830b9dc4a7dcbfaa0043ae5c246bae2f90b82e943a735e66
+    # https://github.com/denoland/deno/releases/download/v2.5.4/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:ff301a55e9f51306c02eb6da76ceba6ac98109fd11dbd7a1f5b71f5794ad725c
+  '2.5.5':
+    # https://github.com/denoland/deno/releases/download/v2.5.5/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:01f30a993f2ce7b7356a358160c3790be93ffaab5a177785e01b8ac483bfd45b
+    # https://github.com/denoland/deno/releases/download/v2.5.5/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:d88433369e3c43e003d93f9ac5d65ae5b1f870c3e8e019a48ea4cf11cbf020bd
+    # https://github.com/denoland/deno/releases/download/v2.5.5/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:b0611da3820664c24c4cbda418f358bd83560b4bf6cd7c67b77a8575606e1ba7
+    # https://github.com/denoland/deno/releases/download/v2.5.5/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:e4bfeb8d5c3cd39ccd0943be4b8b9d190132bd28ed09b25eb6c1356f0142dec6
+    # https://github.com/denoland/deno/releases/download/v2.5.5/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:8c7cb0ab4eca5359ae89894a70c63e995c0750f9ed31fedd8553d8d2872b6543
+  '2.5.6':
+    # https://github.com/denoland/deno/releases/download/v2.5.6/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:fd4f6abc1b6a134fa9a4dba56519f1631f44c88e04e4e3e9a8ff5975dfa66e1a
+    # https://github.com/denoland/deno/releases/download/v2.5.6/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:f5e60ae3dfceb61e5e5a41f22129e40a8bc17f6393b59e75d7ca19ceef32d824
+    # https://github.com/denoland/deno/releases/download/v2.5.6/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:1327356cd63e23d0da7d11d5f5ca6b45902b1b62ee2debd4fbbd0aad2aab9786
+    # https://github.com/denoland/deno/releases/download/v2.5.6/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:bd2a862509f930c5dee2aaef4939d6c161d833a7fec8d385d0c6e55c3136c4c2
+    # https://github.com/denoland/deno/releases/download/v2.5.6/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:32a5b2bcf49432715719c7c769529269fbd08cafdc059b7cecd42f9d771059ab
+  '2.5.7':
+    # https://github.com/denoland/deno/releases/download/v2.5.7/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:aee262ae33dd3376ab83131caab2fcfb06a1916d74aa5323d6c5f2d1ac58c162
+    # https://github.com/denoland/deno/releases/download/v2.5.7/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:80ecfc890b9513b518b3b725db3e49ef0b192b45718f8031a07102f05807d245
+    # https://github.com/denoland/deno/releases/download/v2.5.7/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:96b46584234630724d134c43db2b0896b22b0c63f97bac4460a78f116f3614bf
+    # https://github.com/denoland/deno/releases/download/v2.5.7/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:f3625153548df37c3f94f85666995f7d88932a4b751b230528fa931ffdbca1d1
+    # https://github.com/denoland/deno/releases/download/v2.5.7/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:1f663a493529578978ce4af950d03c20d22b0c4614f790b32cdeb3ceac50fac1
+  '2.6.0':
+    # https://github.com/denoland/deno/releases/download/v2.6.0/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:506fe8daa211e4015a94fb1702e82636756bc3ceb2cc34d4fe3ef31b82a36844
+    # https://github.com/denoland/deno/releases/download/v2.6.0/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:de796c8d3a59f4b1dd71cebc60287b281a03592260f98406477d7ec4154096de
+    # https://github.com/denoland/deno/releases/download/v2.6.0/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:940b4c7c8531687e6a621cce3c8e0efa530d08a639dadf70697bb2788f9c35b0
+    # https://github.com/denoland/deno/releases/download/v2.6.0/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:eef2dc47a3884d38e7e4807c49135fb0673260dc5521533e0569ac20a3e4bd54
+    # https://github.com/denoland/deno/releases/download/v2.6.0/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:2bde8aa54e27048f09a5a1ce1a875b03223430a57b9d96c2cdd6ad3b0bd0a026
+  '2.6.1':
+    # https://github.com/denoland/deno/releases/download/v2.6.1/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:9e1c284e0440ac27f1933aa98edcfe0ef3d1ae7c8f755d67682d182a7d1afc0f
+    # https://github.com/denoland/deno/releases/download/v2.6.1/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:ac1cf4f44f78495b21ee6655a4a3b99b3bebc3c86cd9eb5aab5e3bdda2391ecd
+    # https://github.com/denoland/deno/releases/download/v2.6.1/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:7faf4df82efb9b3cee094cfb3437dc797cc992c0e9dfb2433e7431abee513518
+    # https://github.com/denoland/deno/releases/download/v2.6.1/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:34c3765b50dc0911cc9aaa96fc31bd298fd8eb8faa875a1ebd4afa396d5c2a4b
+    # https://github.com/denoland/deno/releases/download/v2.6.1/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:6668f50508b42fad9ce2dff6912bfaaf7c1a3b23a11e95e9cc7f5647f1cf614e
+  '2.6.2':
+    # https://github.com/denoland/deno/releases/download/v2.6.2/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:b1db28f36d675a270dbde4a423cd3e58bba4783eaea4b4015e84a9cbac3e2b4f
+    # https://github.com/denoland/deno/releases/download/v2.6.2/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:ebd91ecb0085ce9f0be5c7d7e29bffa7ccee5cb58dcd808792009b45df68af7a
+    # https://github.com/denoland/deno/releases/download/v2.6.2/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:c8212fb29fe777cd973c62d0efdd1a4e7ccae1b591f2a159dcfaa68cdc9ccf67
+    # https://github.com/denoland/deno/releases/download/v2.6.2/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:a878fe46b458e26d2cc2ae73b5e0249a6bcb441f49f7817217ecae5abffe8f1e
+    # https://github.com/denoland/deno/releases/download/v2.6.2/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:85b6b6b2f5052614be3826da508f445ccc64a4ba33c0b9df03356463989132a6
+  '2.6.3':
+    # https://github.com/denoland/deno/releases/download/v2.6.3/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:b3c24dc6f3982607896bd795fd6bcbdc53f3d11e8d8190b2a07fd1881eb1148a
+    # https://github.com/denoland/deno/releases/download/v2.6.3/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:92c9496e8c71e6b18abf1f728d6223bb682749e4946f24589a7ef8972fec423e
+    # https://github.com/denoland/deno/releases/download/v2.6.3/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:a011a0c6f1ea120ec60a65969e9d549af894b999cf1d35fe5ee81e694227cce2
+    # https://github.com/denoland/deno/releases/download/v2.6.3/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:3942e5af4d25588b506f49155278239c9fa09e7683a912ca091a346a1fc40733
+    # https://github.com/denoland/deno/releases/download/v2.6.3/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:7fdc01002a90a6ac58b8936e5d7a872fa7885db71d51bac7f776b7b790c82085
+  '2.6.4':
+    # https://github.com/denoland/deno/releases/download/v2.6.4/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:9100bbd0450c17b82002d3948bb8e7e1953c9e6506e63b586e2daa4042eca7f6
+    # https://github.com/denoland/deno/releases/download/v2.6.4/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:dafb54c5454d7fcca81305215442e832e0c34e90b76a2e9a31d0676cbb06bfc6
+    # https://github.com/denoland/deno/releases/download/v2.6.4/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:0774ae74018ef970ac7364ecec5ef1689b2d67c177be8a541540ef106149d1d9
+    # https://github.com/denoland/deno/releases/download/v2.6.4/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:14b783336505b06cda198eba0f23ff11cebed5eaadb1907fac31ded6e09c1cdb
+    # https://github.com/denoland/deno/releases/download/v2.6.4/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:0273e3472a4987a1aeacbda8153d023dbab9151296e15977977ef6bdbbca485b
+  '2.6.5':
+    # https://github.com/denoland/deno/releases/download/v2.6.5/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:e0f109b9ae6d828512bdbfc0524779ea42d7c117efd351860589c07506803436
+    # https://github.com/denoland/deno/releases/download/v2.6.5/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:6613f3ccfc7e36d91b1a856d0a3d3a6d1286d09a9f0d775f99e50706e0ebc81d
+    # https://github.com/denoland/deno/releases/download/v2.6.5/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:7838e9f0cd3c516c973745a0ad8527776d39f60f24d09d77757167652d6b70d8
+    # https://github.com/denoland/deno/releases/download/v2.6.5/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:4cb433b3b94c0a0b337208613f685e2808edefdc235c2b135807d8a3eefd9dcb
+    # https://github.com/denoland/deno/releases/download/v2.6.5/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:4052ba436dfbe2e9dc94cef2e113218ce6ae0f11dace651764396a5a8f69de8c
+  '2.6.6':
+    # https://github.com/denoland/deno/releases/download/v2.6.6/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:73a4662b078dd5fab5b461cc960ea635be26f3b8bdb84c689793b418e180ffa2
+    # https://github.com/denoland/deno/releases/download/v2.6.6/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:aa97ff7a7ec2c3d88cbd4acb0a9948653d8c4e134061cf830c5645cca54eb1ed
+    # https://github.com/denoland/deno/releases/download/v2.6.6/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:0e26574aa9028e4b574909a4f561bc7614bef36b0c2cab02ca99b60d838db5fc
+    # https://github.com/denoland/deno/releases/download/v2.6.6/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:0f5b24e51878a355c86b44d40f19756c921e9205ff861a7583a499bdd7837955
+    # https://github.com/denoland/deno/releases/download/v2.6.6/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:ca0531d490803b96f052317d06cab6e357a82a9860bd3af1929bdfab183301ef
+  '2.6.7':
+    # https://github.com/denoland/deno/releases/download/v2.6.7/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:c5626c9ee10e87201706fc5e64ed5a44b31527d98c130f164e149e1477c0a87d
+    # https://github.com/denoland/deno/releases/download/v2.6.7/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:d2aedfa8c73e258cce78dc80e8d0e764a69d4a09d946d32f0c29eef46592b82f
+    # https://github.com/denoland/deno/releases/download/v2.6.7/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:d4e8c2acc7f178d39310dbef8241c802898dec1469d3acb81fc084fa0cf51bb4
+    # https://github.com/denoland/deno/releases/download/v2.6.7/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:fae025e69cada67fb57affdda26abbe72991b02b515c3221e92c58aa8a642cec
+    # https://github.com/denoland/deno/releases/download/v2.6.7/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:71aaec50a92e06b2f5fed982b332c07a35e11798ca9a359db7603ae5f19c2d8b
+  '2.6.8':
+    # https://github.com/denoland/deno/releases/download/v2.6.8/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:e24aa1134b220d7185fa78136886b9a2d4014f0fa16ac6bec08b0f8f623344a1
+    # https://github.com/denoland/deno/releases/download/v2.6.8/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:09a0a800be639986515540ddae2f2752625ed412f63d36c7152c2a72ee78c2d7
+    # https://github.com/denoland/deno/releases/download/v2.6.8/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:febe91c13a3bd5509f77058f1376bff99c76b518046ebd46fe385bbf81b836d9
+    # https://github.com/denoland/deno/releases/download/v2.6.8/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:03a0dccb3fb3d8659cc737e7cc1bbe579d919752725ed2be8c145f75b473add8
+    # https://github.com/denoland/deno/releases/download/v2.6.8/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:9dee1808ebd2c9b95710e2ffd80c756f29df0364b5d6a53df017521cc2383783
+  '2.6.9':
+    # https://github.com/denoland/deno/releases/download/v2.6.9/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:8a677a4b0cea1a25aaecfc70d6c6a288f9ad69af0a92e9e9d513cabaaf3c688f
+    # https://github.com/denoland/deno/releases/download/v2.6.9/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:d1cd2f5f08abdc22156b67fc1cd9e8dcd2e8e3ab5caffe1da603992c8b1b5d67
+    # https://github.com/denoland/deno/releases/download/v2.6.9/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:2d2feaed5aa9ac55c2207adcbe45fc0773632c2fac8cf5f3d41b691fe2246ed3
+    # https://github.com/denoland/deno/releases/download/v2.6.9/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:ce1961bde80352d43d1967b5f5b92eb7be66afa7e942700e66b6d7474485a69a
+    # https://github.com/denoland/deno/releases/download/v2.6.9/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:81f8da15540aa7cdcb1e37c13ee15e919b2aa26b65157c2aa69fed7c037dbfa5
+  '2.6.10':
+    # https://github.com/denoland/deno/releases/download/v2.6.10/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:a7c9d5c1f93bfaabe03c3c0583a8c88caf695db3cec4dea2938440038609f225
+    # https://github.com/denoland/deno/releases/download/v2.6.10/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:ad4031b16b193997cd40d2bf68c9af8b5148e0f39c1e975cfbb6d60ecec19496
+    # https://github.com/denoland/deno/releases/download/v2.6.10/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:6b26d272c2107ca63474c5702c824132a4a3e4469463edf0f327b9b5a5f5f854
+    # https://github.com/denoland/deno/releases/download/v2.6.10/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:549d631ebe2421ee5e16b7a194764ba649ce2d1f4527496c2e607e551b7979b0
+    # https://github.com/denoland/deno/releases/download/v2.6.10/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:cdc880f43913f105de02a484005e5a5ed030c905e5a67e288f9ecadde6a86f62
+  '2.7.0':
+    # https://github.com/denoland/deno/releases/download/v2.7.0/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:f1ca687ba8545105ba5809688ef659d96fe4272acc11e8b4800657cdb0045b7d
+    # https://github.com/denoland/deno/releases/download/v2.7.0/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:04d35f9f836c92804dcfb433740e0c6dbdea2b32b444a50dc71aa03dcaf06589
+    # https://github.com/denoland/deno/releases/download/v2.7.0/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:e7895110bab2d77c4ae9878d1c75d44d0b5219f13f337322b210ebcc8867e6ff
+    # https://github.com/denoland/deno/releases/download/v2.7.0/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:f3a51563029919c8043a79c03e04c3737a40b13c0847f3f5ef90e993d95359b5
+    # https://github.com/denoland/deno/releases/download/v2.7.0/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:1b239846bc513ab3e29a7bf054738c0f937753a6abf3513c95afb320b1f24eb6
+  '2.7.1':
+    # https://github.com/denoland/deno/releases/download/v2.7.1/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:b7154ae42839d7b1453422e2f33c907e5c68fde8fe9f145cd43b8dd083671a6f
+    # https://github.com/denoland/deno/releases/download/v2.7.1/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:bfe62e582faceb9885748f00a9f44cd5af458b9d08d7ac8275c4048ff1bb1540
+    # https://github.com/denoland/deno/releases/download/v2.7.1/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:94d71d4772436de27a0495933ca4bab7b6895992622b65baeaf4b7995dae1e69
+    # https://github.com/denoland/deno/releases/download/v2.7.1/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:5478393fc9893c6f3516cee7579453a990834ceebf5ff44aaced2d0f285302d7
+    # https://github.com/denoland/deno/releases/download/v2.7.1/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:bc3392a0f50be9a1ecb68596530319308639a6f69d99678a0018c47e23a10c1f
+  '2.7.2':
+    # https://github.com/denoland/deno/releases/download/v2.7.2/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:bc3af4d1bedd7893664b925c0f39fb08f7b12242e57ed4acdc0cf64540b4449c
+    # https://github.com/denoland/deno/releases/download/v2.7.2/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:c36c0b284d084dfe7045a106e60bd98d919183fd69d7902a42f3c7a244bf4386
+    # https://github.com/denoland/deno/releases/download/v2.7.2/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:3a85708aff801e95105cce4683eb9bb9ea1f5b33a63357ad86af852c98c07f95
+    # https://github.com/denoland/deno/releases/download/v2.7.2/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:008035e9ebe713928ffa6291daf03fa365978795e46403da518575a00a799ceb
+    # https://github.com/denoland/deno/releases/download/v2.7.2/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:b4a602e2acc19e7204b5d45b0db533b1e348ba083be9a5dc297a2e1812bf45fc
+  '2.7.3':
+    # https://github.com/denoland/deno/releases/download/v2.7.3/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:97692549c433fb2967123ee2ad1b7599f2a0b7b745f9919bb791aee1738c966a
+    # https://github.com/denoland/deno/releases/download/v2.7.3/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:a95cc1f29a5e82350c8b67cfcde2f3fb08591d458d75ce948c7d760e7e1ee816
+    # https://github.com/denoland/deno/releases/download/v2.7.3/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:41e0aa83da0d5527959fe53400a705271a3c64e501732c50841e7b60782eb3ce
+    # https://github.com/denoland/deno/releases/download/v2.7.3/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:916d96272ca58875e144f52fe241ccd538869ecce0e48b34977cafcf87c3daa9
+    # https://github.com/denoland/deno/releases/download/v2.7.3/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:2592756b13a1f19dddc0da54950d03f3127c1f3c354e87a975c33efacb322860
+  '2.7.4':
+    # https://github.com/denoland/deno/releases/download/v2.7.4/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:aef56590931e785af10bdab2077a2a01344b620c78b7086b88ebca73962ef25d
+    # https://github.com/denoland/deno/releases/download/v2.7.4/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:d2b99d1c072cab6ec8ececda1a1bd5889a9ea5217fafd9a9a9f5b0e56ef5e9cd
+    # https://github.com/denoland/deno/releases/download/v2.7.4/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:d2a0c8ea92ff852336a5e31293b2224fb75c22c68692c27ede5871ed88bc21fd
+    # https://github.com/denoland/deno/releases/download/v2.7.4/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:a4b7bddeae8f2050b08e6228bce8368a1a08ea021f1c45f31976f39e3b1ee509
+    # https://github.com/denoland/deno/releases/download/v2.7.4/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:65ccaf62b0e9ded08c02cb102d54c1c9f8249592218cb3cb038eb818a94cfbf8
+  '2.7.5':
+    # https://github.com/denoland/deno/releases/download/v2.7.5/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:fd0a9e6cf085acb861b67577a13bfd0b1829e1c6d6a6dcfd35bcb8f05c973a47
+    # https://github.com/denoland/deno/releases/download/v2.7.5/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:69259408777465378ad78ea97c3ec6722704a93caabdb8d272b36d93d8025101
+    # https://github.com/denoland/deno/releases/download/v2.7.5/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:0bf523e2909da9bfc56100461cd70a1287ae247e6c63b390c52605941d370dd1
+    # https://github.com/denoland/deno/releases/download/v2.7.5/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:5d70f1aef868a10dd537539f828abdfd6646614ef4ab83975f4d59341b0e2927
+    # https://github.com/denoland/deno/releases/download/v2.7.5/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:cd4666cea151dc6b02df67a8a163fa33c53564a901bb47a535b3bedf6534093b
+  '2.7.6':
+    # https://github.com/denoland/deno/releases/download/v2.7.6/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:f930789c59335e374ebe28671f3b426c2e40e5328de0edab7002185f81fdf857
+    # https://github.com/denoland/deno/releases/download/v2.7.6/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:abf6b16e8fbd8aa3907bc9d56630a53a256feb31c2dafa80a92129da17308b81
+    # https://github.com/denoland/deno/releases/download/v2.7.6/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:5f61e0302f8e17bbb52ce46aa33a560f1fc15152312c452d3c24e61d72196fdd
+    # https://github.com/denoland/deno/releases/download/v2.7.6/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:4d263ee0eef2beb06b9bc6fe997f849d8aba5fd14465da7fcd12e5dc4850cc03
+    # https://github.com/denoland/deno/releases/download/v2.7.6/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:316876e652fe839eec6e4223fb4e685bc8591897ef41889a3f614540e2ba7cda
+  '2.7.7':
+    # https://github.com/denoland/deno/releases/download/v2.7.7/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:0cd918870657ccc3d96ac682290e894dda374e2a742424aae9118b258a6cf7a3
+    # https://github.com/denoland/deno/releases/download/v2.7.7/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:e654ef4b41d8f1369dfe7d69374c8f226660153d077e0ac25353d454e03ef798
+    # https://github.com/denoland/deno/releases/download/v2.7.7/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:dcb4aa0a87a1e0e3a096692d27443bd2496e9204b327150fb01b31984255c3aa
+    # https://github.com/denoland/deno/releases/download/v2.7.7/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:2ca88d69c369a2757f17fce7c21d979f04cf56a6990d1f3858bd80b0487d0b74
+    # https://github.com/denoland/deno/releases/download/v2.7.7/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:5f0ef47e706ecdae5e6248e33bf367340b1d86f87886f60419fe7450f6ffc39a
+  '2.7.8':
+    # https://github.com/denoland/deno/releases/download/v2.7.8/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:4aa161f11f2560b6e8dc543c0d96a87d7d208989eb82380bd5c2e263e36bed12
+    # https://github.com/denoland/deno/releases/download/v2.7.8/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:83eae2c5a32eca2b16740cac76c23967e7e3fe1b356cf95625b7b6f4a0f366d8
+    # https://github.com/denoland/deno/releases/download/v2.7.8/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:9348fd9ce2fc0ed10f343f9c48c2fc3dfb36bfd7ca22041fd09b11c70536b984
+    # https://github.com/denoland/deno/releases/download/v2.7.8/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:020a5524119be371627ff164677965771d097359ac59d40ca48bba069acc3e61
+    # https://github.com/denoland/deno/releases/download/v2.7.8/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:1004913bb6385cde26db96a8a0e94bd752a89bc244317b94e916072b3038a85c
+  '2.7.9':
+    # https://github.com/denoland/deno/releases/download/v2.7.9/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:1d7e719118120b6e9bc6e3e76624a25732970e661d740d09bb930a3bc01119ff
+    # https://github.com/denoland/deno/releases/download/v2.7.9/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:f8e13d1670ed0b3d955e7a218386e1b2c6b98c3eb7923d4cfa04f1bc73404ed9
+    # https://github.com/denoland/deno/releases/download/v2.7.9/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:f2cb68a66bce2d4828429545ea7c2265b9f165e612629fc67e3dd39f13b87471
+    # https://github.com/denoland/deno/releases/download/v2.7.9/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:f05e7152e1b70dd2fc11dfe1006fb2b6b3111b9da83111804a52278e03d4cd8d
+    # https://github.com/denoland/deno/releases/download/v2.7.9/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:647e44e3e9b4a905727b988f82ae33b598b7711795a68f12780ecc466c91dacd
+  '2.7.10':
+    # https://github.com/denoland/deno/releases/download/v2.7.10/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:fd8e33f02205594a06dbdf5b203117cec675ec9870f39e5f32d8cafc544de2f5
+    # https://github.com/denoland/deno/releases/download/v2.7.10/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:01dd43509acf645788f1dce9d32d7533e6f3b58b6f973bee4f8b0ef041ff67e4
+    # https://github.com/denoland/deno/releases/download/v2.7.10/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:1c1d067cb5356aee3ed281c2466bbbda349e6a455b1e88496c8f6ac4a27e1f5f
+    # https://github.com/denoland/deno/releases/download/v2.7.10/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:df7e6481dca9893dc874ab971b8b5677d3aff25721160d7e6d90bcec2e85406a
+    # https://github.com/denoland/deno/releases/download/v2.7.10/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:11daea06670acec142e027c807415ba5820e8f7630c7b2f8be65a0cfcde6eff6
+  '2.7.11':
+    # https://github.com/denoland/deno/releases/download/v2.7.11/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:16990cd4f3728b82b0f1432b233214fe793a0e03c27d77a2ee89f27b3e984097
+    # https://github.com/denoland/deno/releases/download/v2.7.11/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:1c9024937e711d17c20bc0fd510147aba6d5315ed6cfbe0fa0e6d3cee8a681b7
+    # https://github.com/denoland/deno/releases/download/v2.7.11/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:8bd617ed5d999115eaa249edba493ab313afb32be94fcb2c71db1828a8376eb8
+    # https://github.com/denoland/deno/releases/download/v2.7.11/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:a01abae36024b9a6cfa9ffa5fa8325d71993e115fb7a8ab79f2720fe83b7fb5b
+    # https://github.com/denoland/deno/releases/download/v2.7.11/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:2da6fd51ad6af3b8711ff327b448b76b1dc8ee75678842aff637b6827205d8bd
+  '2.7.12':
+    # https://github.com/denoland/deno/releases/download/v2.7.12/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:4646ec32b4296fdf963a62a3df3d57e342a3c70376976e5690c34d42e23a3080
+    # https://github.com/denoland/deno/releases/download/v2.7.12/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:4116c1bb5fa2bba348a1f89c5392d5ecdbb505dd7166796870660556ea6c6c53
+    # https://github.com/denoland/deno/releases/download/v2.7.12/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:f0db746796ff2155444e4b6b42b24ff1139882626e2cdc3943743a7980f4bc2a
+    # https://github.com/denoland/deno/releases/download/v2.7.12/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:b303d779f20b9ce01355e65430cd9bf921b3b34fa04bde01e1ccea05f180fddc
+    # https://github.com/denoland/deno/releases/download/v2.7.12/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:4694916acf93954611339618f19dfec01d8128d9a11402838e65be76e572bc5e
+  '2.7.13':
+    # https://github.com/denoland/deno/releases/download/v2.7.13/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:d7b452de2578742889b70a7e3cf90eb14b8e6b1bca4758380da3630d694f04ff
+    # https://github.com/denoland/deno/releases/download/v2.7.13/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:c017fa8389bd96b6b07b3416bdb8d37074ab2ff1c83a9c94f7b2a6a7da026dac
+    # https://github.com/denoland/deno/releases/download/v2.7.13/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:3925338e4548f54076bd24285779d5d2a1640a7941f564e7c7d992ef10d68d41
+    # https://github.com/denoland/deno/releases/download/v2.7.13/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:b4153bee3c24074c83513e1a209ffc982277f88b184caccd4de9ba5113cfa2e5
+    # https://github.com/denoland/deno/releases/download/v2.7.13/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:e2e63288d11e3f36855b60d77585844cbc5146600cbc7224e2d9276a35378089
+  '2.7.14':
+    # https://github.com/denoland/deno/releases/download/v2.7.14/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:3287efef53606966469cb6a02781327be22b908959397f976e2996dc1b64ae0f
+    # https://github.com/denoland/deno/releases/download/v2.7.14/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:b815c919452b5993a7c22df018a88c2f706eea6b5e0aa7802b2b0709edde01e8
+    # https://github.com/denoland/deno/releases/download/v2.7.14/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:25f9871f5c1d9e999d60071f8069767134495fd601d2e2c7ce1e8c641487bda0
+    # https://github.com/denoland/deno/releases/download/v2.7.14/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:c89149513bf8e82ab5b351dac544f8c0cada90753bd2f576f46325fb67997ae1
+    # https://github.com/denoland/deno/releases/download/v2.7.14/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:aeb5825f83b4a9cd7f9355a1c4ddd666205dacf76ccb7b98c2b10e066bc9e4bb
+  '2.8.0':
+    # https://github.com/denoland/deno/releases/download/v2.8.0/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:be2c8b53c8ca1d66be76feb9b1a524419da708b00d4ca074cf5c633c81c1627b
+    # https://github.com/denoland/deno/releases/download/v2.8.0/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:933a6a7d2985957271cd2085a5a5a1832398aa221a354daab5635196cf2cbbae
+    # https://github.com/denoland/deno/releases/download/v2.8.0/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:9b98d1f456878c8ac5caa55779a04f2f1f91f8e942d6ef3f887681698f634adf
+    # https://github.com/denoland/deno/releases/download/v2.8.0/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:d6eb643b7f1afb22139f4aa17c4d97bf7ddab4e01e1820edcb30b9ae5c3a7391
+    # https://github.com/denoland/deno/releases/download/v2.8.0/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:dba813b8b69d6218cffb11252b9e4e6036ca2c9d79843cde367b4b369aaf9634
+  '2.8.1':
+    # https://github.com/denoland/deno/releases/download/v2.8.1/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:2d7bb6195226ac832e0bf7109a115f0af65ee69ac797a4bbde5b27a06cc242d9
+    # https://github.com/denoland/deno/releases/download/v2.8.1/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:67e9df91870fd0af700df924173e3009ea7ff6956e2c3c3bb86065d6070d0fd6
+    # https://github.com/denoland/deno/releases/download/v2.8.1/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:5fb5bac71f609fb91ec8960fb290885aadc27eeb22f07a8eca0c3db6be38b11a
+    # https://github.com/denoland/deno/releases/download/v2.8.1/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:47473845e0522ba11dd279e3dd318e2d84ee200c56b8280594e0ae0b0f827460
+    # https://github.com/denoland/deno/releases/download/v2.8.1/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:8154e2de0ee8c1cae31fa88e078724aaef0295fab9fd2ad6f8520389cee908f6
+  '2.8.2':
+    # https://github.com/denoland/deno/releases/download/v2.8.2/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:184da7a5267ab649bc08821b3bc3ce6805d8e6985fb82707cb8d5e9fd6535362
+    # https://github.com/denoland/deno/releases/download/v2.8.2/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:48647189aee6454ed9b9852fa700a77f92b39465c04c625901d165bc8e937afc
+    # https://github.com/denoland/deno/releases/download/v2.8.2/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:6fe073b11cabeba2f2726d8a3d1592b198aec5f23dab3473d0dc8d5ec7aee1c9
+    # https://github.com/denoland/deno/releases/download/v2.8.2/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:77cf27f835f1921e49434449675c57432c6314d54edc725e2474cc825546e206
+    # https://github.com/denoland/deno/releases/download/v2.8.2/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:02e5eb795c9f763772dfd081429cead9029e0a4a6aaff6d4e5f3ed6d2e94d361
+  '2.8.3':
+    # https://github.com/denoland/deno/releases/download/v2.8.3/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:30455b845ffa6082209c3590269c910ad3b7efdf28c9879afd4006c47ae54197
+    # https://github.com/denoland/deno/releases/download/v2.8.3/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:d4589cc1ffcbf1995c92a0127d932aaf832ac70cfdcc6d5b7bf38043cf303575
+    # https://github.com/denoland/deno/releases/download/v2.8.3/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:7fdd1f42e6b0855421ecf27bb406e2492ade1087c85e30ebf0deab6280ea743c
+    # https://github.com/denoland/deno/releases/download/v2.8.3/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:4254ec12123cfcf88b87703d7acf092a1ea024bdf9be8dd3cd9d4474761cb74e
+    # https://github.com/denoland/deno/releases/download/v2.8.3/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:88b350be928fdba0e5d8142ff7c101a17133426371e3cf5ed0e0f74e62476f6c
+  '2.9.0':
+    # https://github.com/denoland/deno/releases/download/v2.9.0/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:96c9c73fc05ea57603bc28d8071d41e861bd40bcf2a9f849dd5969ed1a2c8498
+    # https://github.com/denoland/deno/releases/download/v2.9.0/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:a0f266eb189af2f27db0c6dcf9eb2f68ba2e8bbff1442c969ace398463f8b2bf
+    # https://github.com/denoland/deno/releases/download/v2.9.0/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:37e3a8e5f4ee360d08bbeec9ee07fdcaa9dcd1a39d4aeaac5807354aec557451
+    # https://github.com/denoland/deno/releases/download/v2.9.0/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:04f71604d738ef2a3b0c08d00743b1a6580fd65d0dab604da2f57f30f4c74b55
+    # https://github.com/denoland/deno/releases/download/v2.9.0/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:2d11cf0505d4600a4492de8d07456a7a5e7eedebf68bdcbcb9092f520fcde0f1
+  '2.9.1':
+    # https://github.com/denoland/deno/releases/download/v2.9.1/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:710c54d63477d1100844ef4818f19507ce0dbf40510903b1d883f19e394446a2
+    # https://github.com/denoland/deno/releases/download/v2.9.1/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:0a60d079fa79635a59803074dbbfe86ccc35746dc2c4f8d73f2e50338b3283a9
+    # https://github.com/denoland/deno/releases/download/v2.9.1/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:ab310b4232cca207d40ffa41867e93aaf9f893802bc76756e74f486a6b21b371
+    # https://github.com/denoland/deno/releases/download/v2.9.1/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:89cbc8c974247772d9200724741b4e692ef49fe470b2ff555da905817c3daa11
+    # https://github.com/denoland/deno/releases/download/v2.9.1/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:ee3473502118eab301eca93aa6b31d6b0b6c1602d0f59e4cb89d4a262b12f6e7
+  '2.9.2':
+    # https://github.com/denoland/deno/releases/download/v2.9.2/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:934d1bd5cb09eaed7f2e4a4fc58208d04a3c5c0fcde9f319d93d735265c67a4a
+    # https://github.com/denoland/deno/releases/download/v2.9.2/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:310b8f48e59964ff18890d35e64f64fb90e8b1cc5d9ebff8c818327d5afb16d2
+    # https://github.com/denoland/deno/releases/download/v2.9.2/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:5fe194d26ac5ef77fcc5288c2c438c7a0465f3b6180440ebf04092714bf2dcdf
+    # https://github.com/denoland/deno/releases/download/v2.9.2/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:c953379e5a85a0a30e99aa51b807633e380e809a1181f53e4904d5fa73785bff
+    # https://github.com/denoland/deno/releases/download/v2.9.2/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:687ae485168ba73a4f1ee3a954eb4f077eca82f2fefd236a6a83a3889287876c
+  '2.9.3':
+    # https://github.com/denoland/deno/releases/download/v2.9.3/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:8101865641cbede56f08ad19c0a67a87df84bce127fee0d3e3e1f7467717ffa6
+    # https://github.com/denoland/deno/releases/download/v2.9.3/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:753937db98a4b56cbbbd26e8f00eb4b789191a229afec93f74bcfa4e79bc2c8b
+    # https://github.com/denoland/deno/releases/download/v2.9.3/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:60343461ac5fe3a31f4ef12667f2946bb852e20655c8610aeb7e751e87f7df3a
+    # https://github.com/denoland/deno/releases/download/v2.9.3/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:cff2bce236fde0952aac62a5699464c46901b4eb1e61d0caffbb33d556e098c1
+    # https://github.com/denoland/deno/releases/download/v2.9.3/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:1b2972f7ceb6df28d9600eab18d423bebb9aa18db02f01d7eb37a5b501482203
+  '2.9.4':
+    # https://github.com/denoland/deno/releases/download/v2.9.4/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:c24f955d9fbfe0ea5ae2b501c8e71ae76e31e4c9782390a54a284b3364fda725
+    # https://github.com/denoland/deno/releases/download/v2.9.4/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:111da5c05c240cfdc4340f234a0e3539d39dbcb6755221f19dcd60bacc8be5aa
+    # https://github.com/denoland/deno/releases/download/v2.9.4/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:68ed08b05c56cf887e9aa509947dc3f468f7e12f47a13e5c1abd51d46d1453ef
+    # https://github.com/denoland/deno/releases/download/v2.9.4/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:f757df6d3991e37601c69fad56c22b37c4ea77b5dcfad3636a642c2ba4c9b19f
+    # https://github.com/denoland/deno/releases/download/v2.9.4/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:6d17647fdbf9c587a581dba205054c4ccf732dae0a196cc1e9b44c07589db412
+  '2.9.5':
+    # https://github.com/denoland/deno/releases/download/v2.9.5/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:8b010a3b1a4a0188a67cdb8a7a27348b2a501af78aec7fc74f2ace167368d530
+    # https://github.com/denoland/deno/releases/download/v2.9.5/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:6b7cae3a8fc4385a59dea3146fcb8bad7fea4230e0ad36a8c692afacbc254be0
+    # https://github.com/denoland/deno/releases/download/v2.9.5/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:171efab55ac6b9881fd53ee4c20f8bf3bb1340ffc618483746909014db12216a
+    # https://github.com/denoland/deno/releases/download/v2.9.5/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:c1b8b89a81e91b2a8b3f96def3195d08cfe3a105651da7908d53061f7140510d
+    # https://github.com/denoland/deno/releases/download/v2.9.5/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:b796aadd131f6930560c1ee040cf0d6f53933fbb987464e9ff46bd7ea4830615
+  '2.9.6':
+    # https://github.com/denoland/deno/releases/download/v2.9.6/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:394f07f4da2bebe6ce6f1e7ce0fa16429b29b08c35e3fac3fe25972676dff4b2
+    # https://github.com/denoland/deno/releases/download/v2.9.6/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:9a46afc6c392c7cd2ff71a31558935545b46408d0e87f7a86908c712721c046e
+    # https://github.com/denoland/deno/releases/download/v2.9.6/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:15e5300b0ba3c3695a7621d90160a746ec9e710228cee639afa9d580f6e3cd11
+    # https://github.com/denoland/deno/releases/download/v2.9.6/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:7d4524b82bcc557fe020a1a5b56956ed42b992ae5b28026e8ad5d17329533f5f
+    # https://github.com/denoland/deno/releases/download/v2.9.6/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:213a2f304f04d3c9cb5220669afad138f60a5aab1fe80962abdeb8f35807a472
+  '2.9.7':
+    # https://github.com/denoland/deno/releases/download/v2.9.7/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:c6527f24f4b16031d3ae4fa9f658d5f11534c8d84ce7dc8502420280919c3490
+    # https://github.com/denoland/deno/releases/download/v2.9.7/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:c832298b1ad4422481334855f6003e0f54145762c5a134f20a489511d2f65bbf
+    # https://github.com/denoland/deno/releases/download/v2.9.7/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:a0c3101b4158d1dfb7d6a78a7bf0f3de80c96bb423c152beec8beb22786f2238
+    # https://github.com/denoland/deno/releases/download/v2.9.7/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:95daaff11c116a52ad54785e7914c8e9c9cdcaba793c5ed929c74ca2d8e6259a
+    # https://github.com/denoland/deno/releases/download/v2.9.7/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:5cd46d6268f6f78f5d88bdc7159d20bd44cdaa4b3303474839f87ec6fe7ae25c
+  '2.9.8':
+    # https://github.com/denoland/deno/releases/download/v2.9.8/deno-x86_64-unknown-linux-gnu.zip
+    unknown-linux-gnu-x86_64: sha256:e890975bc2549807bbcc0b584ffafda72cc7c93349dd99c80483dd784f6c4609
+    # https://github.com/denoland/deno/releases/download/v2.9.8/deno-aarch64-unknown-linux-gnu.zip
+    unknown-linux-gnu-aarch64: sha256:d49596c20b9788cf8f5d8ddf644103d4bde56ed239753f0bdb92ba9361d51905
+    # https://github.com/denoland/deno/releases/download/v2.9.8/deno-x86_64-pc-windows-msvc.zip
+    pc-windows-msvc-x86_64: sha256:cba84b26e0df5ae7f74fc66b86a95b866872a86292ebd84fa1e959927edd93bf
+    # https://github.com/denoland/deno/releases/download/v2.9.8/deno-x86_64-apple-darwin.zip
+    apple-darwin-x86_64: sha256:4b2f5edd2639b7470f034238b321d7002d8dfb4726d8558f52c17afac370eb2c
+    # https://github.com/denoland/deno/releases/download/v2.9.8/deno-aarch64-apple-darwin.zip
+    apple-darwin-aarch64: sha256:9f0bf660393da2eaff044cdc7444cb08c73f235849b61d224d825a194ce7c98e
