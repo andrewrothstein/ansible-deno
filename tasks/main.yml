@@ -1,4 +1,11 @@
 ---
+- name: Installing andrewrothstein.alpineglibcshim
+  ansible.builtin.include_role:
+    name: andrewrothstein.alpineglibcshim
+  vars:
+    # these binaries need a real glibc; gcompat is not enough
+    alpine_glibc_shim_provider: sgerrand
+    alpine_glibc_shim_libgcc_s: true
 - name: Resolve platform specific vars
   ansible.builtin.include_vars: '{{ item }}'
   with_first_found:
