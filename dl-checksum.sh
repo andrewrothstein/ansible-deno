@@ -43,7 +43,7 @@ dl_ver() {
     dl "$ver" apple-darwin aarch64
 }
 
-for v in "${@:-2.9.8}"
+for v in "${@:-2.9.9}"
 do
     dl_ver "$v"
 done
